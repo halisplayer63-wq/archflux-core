@@ -16,7 +16,7 @@ Proprietary CAD, BIM, and environmental simulation suites often carry high licen
 
 * [x] Define core project scope, licensing model (MIT), and architectural workflow requirements
 * [x] Build core geometry and solar/daylighting evaluation modules
-* [ ] Add automated unit tests, sample datasets, and CI workflows via GitHub Actions
+* [x] Add automated unit tests, sample datasets, and CI workflows via GitHub Actions
 * [ ] Publish initial `v0.1` release and package distribution on PyPI
 * [ ] Publish contributor guidelines (`CONTRIBUTING.md`) and workflow tutorials for external contributors and university labs
 
