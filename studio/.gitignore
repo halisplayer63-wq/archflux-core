@@ -1,0 +1,13 @@
+# Çalışma zamanı ve kullanıcı verileri
+__pycache__/
+*.pyc
+araclar/arayuz/_yuklemeler/
+araclar/kutuphane_renderlar/
+araclar/varliklar/kullanici/
+araclar/cikti/
+araclar/test/
+araclar/_furnea_tmp/
+araclar/uygulama/edge-profil/
+araclar/firma.json
+*.log
+*.txt.err

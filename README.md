@@ -24,3 +24,7 @@ Proprietary CAD, BIM, and environmental simulation suites often carry high licen
 
 This project is released under the **MIT License** so practitioners, educators, and open-source developers can freely inspect, modify, and build upon it.# archflux-core
 Open-source computational design and daylighting simulation core for architecture
+
+## ArchFlux Studio (`studio/`)
+
+This repository also contains **ArchFlux Studio**, a local, offline AI render studio for architectural renders and furniture product photography. It runs on ComfyUI with FLUX.2 klein and SAM3, and its UI and docs are in Turkish. See [`studio/README.md`](studio/README.md) for the tools, requirements and setup.
